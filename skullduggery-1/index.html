@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skullduggery – Jack Morehart</title>
+<meta name="description" content="Jack Morehart — game designer and developer. Kiloton, Sushi Boat, Skullduggery, Neon Miami, NIMITZ.">
+<link rel="icon" href="../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500&family=Space+Mono:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="project-page">
+<header class="site-header">
+  <a class="brand" href="../"><i>Jack Morehart – Games</i></a>
+  <nav><a href="../">Home</a><a href="../games/">Games</a><a href="../contact/">Contact</a></nav>
+</header>
+<main class="project">
+<br /><h1><i>Skullduggery</i></h1><video src="../media/N2052403829609336927599259383065.mp4" poster="../media/N2052403829609336927599259383065-poster.jpg" width="1920" height="1200" autoplay loop muted playsinline preload="metadata"></video>This is Skullduggery!<br />
+<br /><div> I made this in April 2023 in under a month as a challenge to myself. It&#x27;s built in Unity, with most of the emphasis on the screen-space shaders I wrote, the sailing mechanics, and the trading mechanics. You can download and play it for free here: <br />
+<br />
+<a href="https://jack-morehart.itch.io/skullduggery" target="_blank" rel="noopener"><i>https://jack-morehart.itch.io/skullduggery</i></a><br />
+<br />
+Game Design Notes: <br />Gameplay is centered around four islands, and the dangerous trade routes between them. Each passage is meant to be risky. Clouds make navigation difficult, concealing rocks, islands, and pirates. <br />The main game loop consists of buying a commodity and finding a port that will pay you a premium for it. <br />The progression system is fairly simple: more money lets you buy larger amounts of cargo, which will yield you more money. </div><div><br />After the player has 10x&#x27;ed their starting money, they can buy a bigger ship that is faster, carries more cargo, and is far more survivable. The last, most expensive ship is essentially a win state, meant to strike fear into the hearts of the roaming pirates.<br />
+<br />
+Tech Art Notes: <br />The visuals are built principally around a Sobel filter, and then a simple sea-shader that I wrote in HLSL and ShaderLab. <br />This was expanded upon with some clouds, and shadows, and finally a map, also included in the same shader. <br />I used compute shaders for this, which was shortsighted, as unity&#x27;s webgl implementation doesn&#x27;t presently support them.<br />
+<div class="gallery"><video src="../media/C2052410586485670430744630359321.mp4" poster="../media/C2052410586485670430744630359321-poster.jpg" width="1280" height="800" autoplay loop muted playsinline preload="metadata"></video><video src="../media/S2052410308327216543278301541657.mp4" poster="../media/S2052410308327216543278301541657-poster.jpg" width="1280" height="800" autoplay loop muted playsinline preload="metadata"></video><img src="../media/U2052409762395825681844121466137.jpg" width="315" height="250" alt="" loading="lazy"><img src="../media/C2052411530995860492821092201753.jpg" width="1298" height="1138" alt="" loading="lazy"></div>
+</div>
+</main>
+</body>
+</html>
