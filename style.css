@@ -140,3 +140,4 @@ h1 i, .brand i { font-style: normal; }
 .row-text .laurels img { height: 64px; }
 .card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
 .gallery.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.gallery.two img, .gallery.two video { aspect-ratio: 16 / 9; object-fit: cover; }
