@@ -89,36 +89,40 @@ figcaption { font: 1rem var(--mono); margin-top: .5em; }
 .row-text .year { font-family: var(--mono); font-size: 1rem; }
 html, body { overflow-x: hidden; }
 
-/* comments (Guestbooks embed) */
-.comments { margin-top: 5rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,.75); color: var(--text); }
-.comments h2 { font: 400 clamp(1.8rem, 3vw, 2.6rem)/1 var(--sans); margin: 0 0 1.5rem; }
-.comments h3 { font: 500 1.1rem var(--mono); margin: 3rem 0 1rem; text-transform: uppercase; letter-spacing: .05em; }
+/* comments (self-hosted Guestbooks embed, js/comments.js) */
+.comments { margin-top: 5rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,.75); color: var(--text); font-size: 1.1rem; }
+.comments h2 { font: 400 clamp(1.8rem, 3vw, 2.6rem)/1 var(--sans); margin: 0 0 2rem; color: var(--text); }
+.comments h3 { font: 500 1rem var(--mono); text-transform: uppercase; letter-spacing: .06em; margin: 0 0 1.2rem; color: var(--text); }
+
+.guestbook-message { padding: 0 0 1.4rem; margin: 0 0 1.4rem; border-bottom: 1px solid rgba(255,255,255,.15); }
+.guestbook-message p { margin: 0 0 .4rem; display: flex; gap: .8rem; align-items: baseline; flex-wrap: wrap; }
+.guestbook-message b { font-weight: 500; color: #fff; }
+.guestbook-message small { font: .85rem var(--mono); color: var(--dim); }
+.guestbook-message blockquote { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.45; }
+.guestbook-message-reply { margin-left: 2rem; padding-left: 1rem; border-left: 2px solid var(--accent); border-bottom: 0; }
+.guestbook-empty { color: var(--dim); font: 1rem var(--mono); margin: 0; }
+#guestbooks___load-more { margin-top: .5rem; }
+
+#guestbooks___guestbook-form-container { margin-top: 3rem; }
+.comments .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 .guestbooks___input-container { margin-bottom: 1rem; }
-.comments label { display: block; font: 1rem var(--mono); margin-bottom: .35rem; color: var(--dim); }
-.comments input[type=text], .comments input[type=url], .comments textarea, .comments input:not([type]) {
-  width: 100%; box-sizing: border-box; background: #000; color: var(--text);
-  border: 1px solid rgba(255,255,255,.4); border-radius: 0; padding: .6rem .7rem;
+.comments label { display: block; font: .9rem var(--mono); margin-bottom: .4rem; color: var(--dim); }
+.comments label span { opacity: .7; }
+.comments input, .comments textarea {
+  display: block; width: 100%; box-sizing: border-box; margin: 0;
+  background: transparent; color: var(--text); -webkit-appearance: none; appearance: none;
+  border: 1px solid rgba(255,255,255,.35); border-radius: 0; padding: .65rem .75rem;
   font: 1.05rem/1.4 var(--sans); resize: vertical;
 }
+.comments input[type=checkbox] { display: inline-block; width: auto; -webkit-appearance: auto; appearance: auto; }
 .comments input:focus, .comments textarea:focus { outline: none; border-color: rgb(95, 255, 212); }
 .comments button {
-  background: transparent; color: rgb(95, 255, 212); border: 1px solid rgb(95, 255, 212);
-  font: 1rem var(--mono); padding: .55rem 1.2rem; cursor: pointer;
+  background: transparent; color: rgb(95, 255, 212); border: 1px solid rgb(95, 255, 212); border-radius: 0;
+  font: .95rem var(--mono); padding: .55rem 1.4rem; cursor: pointer;
 }
 .comments button:hover { background: rgb(95, 255, 212); color: #000; }
-.comments-note { font: .95rem var(--mono); color: var(--dim); margin-top: 1rem; }
-.comments-note small { margin-left: .5rem; }
-.comments a { color: rgb(95, 255, 212) !important; font-style: normal !important; }
-#guestbooks___error-message { color: #ff6b8a; font: 1rem var(--mono); margin-top: .6rem; }
-#guestbooks___success-message { color: rgb(95, 255, 212); font: 1rem var(--mono); margin-top: .6rem; }
-.guestbook-message { border-left: 2px solid var(--accent); padding: .2rem 0 .2rem 1rem; margin: 0 0 1.5rem; font-size: 1.1rem; }
-.guestbook-message p { margin: .3rem 0; }
-.guestbook-message small { font-family: var(--mono); color: var(--dim); }
-.guestbook-message blockquote { margin: .5rem 0 0 1rem; color: var(--dim); }
-#guestbooks___load-more { margin-top: 1rem; }
-.comments input[type=email] {
-  width: 100%; box-sizing: border-box; background: #000; color: var(--text);
-  border: 1px solid rgba(255,255,255,.4); border-radius: 0; padding: .6rem .7rem; font: 1.05rem/1.4 var(--sans);
-}
-.comments input[type=email]:focus { outline: none; border-color: rgb(95, 255, 212); }
-#guestbooks___email-help { display: block; margin-top: .35rem; font: .85rem var(--mono); color: var(--dim); }
+.comments button[hidden] { display: none; }
+#guestbooks___error-message, #guestbooks___success-message { font: .95rem var(--mono); margin-top: .8rem; }
+#guestbooks___error-message { color: #ff6b8a; }
+#guestbooks___success-message { color: rgb(95, 255, 212); }
+@media (max-width: 600px) { .comments .row2 { grid-template-columns: 1fr; gap: 0; } }
