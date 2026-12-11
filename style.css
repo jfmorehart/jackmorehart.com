@@ -133,3 +133,9 @@ h1, .row h1, .project h1, .comments h2, .brand, .site-header nav { font-family: 
 h1 i, .brand i { font-style: normal; }
 .brand { font-size: 1.25rem; }
 .site-header nav { font-size: 1rem; }
+
+/* award laurels (Kiloton) */
+.laurels { display: flex; flex-wrap: wrap; gap: 1.4rem; align-items: center; margin: 1rem 0 1.5rem; }
+.laurels img, .project .laurels img { height: 84px; width: auto; margin: 0; }
+.row-text .laurels img { height: 64px; }
+.card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
