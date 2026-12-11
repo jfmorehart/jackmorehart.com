@@ -116,3 +116,9 @@ html, body { overflow-x: hidden; }
 .guestbook-message small { font-family: var(--mono); color: var(--dim); }
 .guestbook-message blockquote { margin: .5rem 0 0 1rem; color: var(--dim); }
 #guestbooks___load-more { margin-top: 1rem; }
+.comments input[type=email] {
+  width: 100%; box-sizing: border-box; background: #000; color: var(--text);
+  border: 1px solid rgba(255,255,255,.4); border-radius: 0; padding: .6rem .7rem; font: 1.05rem/1.4 var(--sans);
+}
+.comments input[type=email]:focus { outline: none; border-color: rgb(95, 255, 212); }
+#guestbooks___email-help { display: block; margin-top: .35rem; font: .85rem var(--mono); color: var(--dim); }
