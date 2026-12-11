@@ -129,7 +129,7 @@ html, body { overflow-x: hidden; }
 @media (max-width: 600px) { .comments .row2 { grid-template-columns: 1fr; gap: 0; } }
 
 /* display font: Major Mono Display for titles, brand and nav */
-h1, .row h1, .project h1, .comments h2, .brand, .site-header nav { font-family: var(--display); font-weight: 400; font-style: normal; letter-spacing: -0.01em; }
+h1, .row h1, .project h1, .comments h2, .brand, .site-header nav { font-family: var(--display); font-weight: 400; font-style: normal; letter-spacing: -0.01em; text-transform: lowercase; }
 h1 i, .brand i { font-style: normal; }
 .brand { font-size: 1.25rem; }
 .site-header nav { font-size: 1rem; }
